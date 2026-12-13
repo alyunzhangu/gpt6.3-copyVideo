@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨境带货视频复刻"
+  short_description: "上传素材和商品介绍，默认保留原片剧情、机位、节奏和适用话术，支持跨境版本"
+  default_prompt: "用 $shop-video-remake 按参考视频复刻带货短片，商品、人物和卖点见附件及说明。"
